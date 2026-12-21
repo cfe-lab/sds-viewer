@@ -721,20 +721,6 @@
         "filename": "IPB, DNA Prep, PCR & Buffer_281020.pdf"
     },
     {
-        "name": "Instand 1",
-        "category": "TDM",
-        "hazards": null,
-        "date_msds_expires": "July 03, 2028",
-        "filename": "SAFETY DATA SHEET_lyophilized_EQA_2019_04_29_ext_4Jul2028.docx"
-    },
-    {
-        "name": "Instand 2",
-        "category": "TDM",
-        "hazards": null,
-        "date_msds_expires": "July 04, 2028",
-        "filename": "SAFETY DATA SHEET_lyophilized_EQA_2019_04_29_ext_4Jul2028.docx"
-    },
-    {
         "name": "Isopropanol (2-Propanol), HPLC grade",
         "category": "TDM",
         "hazards": "flammable, toxic",
